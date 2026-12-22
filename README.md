@@ -2,6 +2,8 @@
 
 **Caso de estudio · Proyecto personal · 10/2026–11/2026**
 
+Marco Crespi · [LinkedIn](https://www.linkedin.com/in/marco-crespi-)
+
 Dirigí el análisis y lo ejecuté con IA (Claude y Claude Code). Definí las preguntas, las reglas de validación y la escala de confianza, aporté los datos de campo y controlé la calidad. La IA escribió y ejecutó el código.
 
 ---
